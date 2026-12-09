@@ -1,0 +1,7 @@
+{
+  "fixed_utc": "2026-12-09T15:45:15.1871535+00:00",
+  "frozen_script_sha256": "de3e38421080673f44ed6fb3e3ef183b3940557f074e0a058813d201a7722097",
+  "amended_script_sha256": "01462e35161a2342ac435afc1cd066143b6b53b0286568220114006433ba83f0",
+  "initial_failure": "pre-evaluation atlas affine rejected a trailing singleton dimension",
+  "completed_transport_runs_at_amendment": 0
+}

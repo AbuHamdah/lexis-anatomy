@@ -1,0 +1,3 @@
+# Transport atlas input amendment
+
+The first transport command stopped before evaluating any run. The XCP-D atlas is stored as a 64 × 76 × 64 × 1 array, so the affine conversion rejected its extra singleton coordinate. The transport runner now removes a single trailing singleton axis before applying the same three-dimensional affine. The label values, positive voxels, centroids, midline rule, list of runs, tolerances and feature selection criteria are unchanged. The original runner remains beside the Ghent protocol and is retained for the recorded code hash. The amended transport runner applies only to the external format check.
