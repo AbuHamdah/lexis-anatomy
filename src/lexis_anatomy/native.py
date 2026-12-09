@@ -100,7 +100,8 @@ def pearson_reference(series):
     return estimable, r
 
 
-def audit_native(format_name, series_path, matrix_path, metadata, image, snapshot):
+def prepare_native(format_name, series_path, matrix_path, metadata, image, snapshot):
+    """Return a native report header and its evidence in reference order."""
     atlas, scale, atol = FORMATS[format_name]
     lookup = label_index(format_name, metadata, image)
     series, series_labels, native, rows, cols = source_tables(format_name, series_path, matrix_path, lookup)
@@ -120,7 +121,7 @@ def audit_native(format_name, series_path, matrix_path, metadata, image, snapsho
         "max_abs_pearson_difference_off_diagonal": None,
     }
     if len(retained) < 2 or not np.isfinite(reference).all():
-        return {**result, "audit": output_dict(Verdict("unresolved", False, "insufficient_estimable_reference"))}
+        return result, None
 
     index = {label: i for i, label in enumerate(retained)}
     row_positions = [i for i, label in enumerate(rows) if label in index]
@@ -131,6 +132,15 @@ def audit_native(format_name, series_path, matrix_path, metadata, image, snapsho
         "snapshot": snapshot, "atlas": atlas, "format": format_name,
         "sha256": {key: digest for key, digest in hashes.items() if key != "native_matrix"},
     }, max_atol=atol)
+    return result, (observed, reference, declared, ids, manifest)
+
+
+def audit_native(format_name, series_path, matrix_path, metadata, image, snapshot):
+    result, prepared = prepare_native(format_name, series_path, matrix_path, metadata, image, snapshot)
+    if prepared is None:
+        return {**result, "audit": output_dict(Verdict("unresolved", False, "insufficient_estimable_reference"))}
+    observed, reference, declared, ids, manifest = prepared
+    atol = result["comparison_atol_pearson_r"]
     verdict, binding = audit_with_reference(observed, reference, declared, ids, manifest=manifest,
                                             require_manifest=True, atol=atol)
     different_region = declared[0, :, None] != declared[1, None, :]

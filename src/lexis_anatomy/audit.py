@@ -69,8 +69,8 @@ def check_tolerance(atol):
         raise ValueError("Absolute tolerance must be finite and nonnegative.")
 
 
-def bounded_match(observed, reference, atol):
-    """Require one distinct full-profile candidate per position at the stated bound."""
+def bounded_candidates(observed, reference, atol):
+    """Yield the complete set of full-profile candidates for each position."""
     profiles, trials = np.asarray(reference), np.asarray(observed)
     if profiles.ndim == 1:
         profiles, trials = profiles[:, None], trials[:, None]
@@ -78,10 +78,15 @@ def bounded_match(observed, reference, atol):
     ordered_first = profiles[by_first, 0]
     lower = np.searchsorted(ordered_first, np.nextafter(trials[:, 0] - atol, -np.inf), side="left")
     upper = np.searchsorted(ordered_first, np.nextafter(trials[:, 0] + atol, np.inf), side="right")
-    assignment = []
     for trial, lo, hi in zip(trials, lower, upper, strict=True):
         candidates = by_first[lo:hi]
-        possible = candidates[np.all(np.abs(profiles[candidates] - trial) <= atol, axis=1)]
+        yield candidates[np.all(np.abs(profiles[candidates] - trial) <= atol, axis=1)]
+
+
+def bounded_match(observed, reference, atol):
+    """Require one distinct full-profile candidate per position at the stated bound."""
+    assignment = []
+    for possible in bounded_candidates(observed, reference, atol):
         if len(possible) != 1:
             return None, "multiple_admissible_labels" if len(possible) else "no_reference_match"
         assignment.append(possible[0])

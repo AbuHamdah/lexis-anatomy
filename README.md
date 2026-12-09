@@ -7,16 +7,16 @@ LEXIS audits the link between a connectivity feature and its brain-region IDs. I
 Use Python 3.10 or later. The wheel works across operating systems.
 
 ```sh
-python -m pip install lexis_anatomy-2.1.0-py3-none-any.whl
+python -m pip install lexis_anatomy-2.2.0-py3-none-any.whl
 ```
 
 Install the `native` extra to audit XCP-D 4S156 or YaleNeuroConnect Shen268 exports directly. These commands assume the working directory contains the downloaded wheel.
 
 ```sh
-python -m pip install "lexis_anatomy-2.1.0-py3-none-any.whl[native]"
+python -m pip install "lexis_anatomy-2.2.0-py3-none-any.whl[native]"
 ```
 
-The [v2.1.0 release](https://github.com/AbuHamdah/lexis-anatomy/releases/tag/v2.1.0) contains the wheel and source archive. Example scripts are in the repository and source archive. From a source checkout, `python -m pip install ".[native]"` installs both commands.
+The [v2.2.0 release](https://github.com/AbuHamdah/lexis-anatomy/releases/tag/v2.2.0) contains the wheel and source archive. Example scripts are in the repository and source archive. From a source checkout, `python -m pip install ".[native,laterality]"` installs the optional dependencies for all three commands.
 
 ## Square and packed exports
 
@@ -53,6 +53,18 @@ python examples/run_native_workflow.py --cache native-cache --out native-audit
 ```
 
 The example retrieves the same 24 public derivatives from [ds006623 v1.0.0](https://doi.org/10.18112/openneuro.ds006623.v1.0.0) and [ds007286 v1.0.7](https://doi.org/10.18112/openneuro.ds007286.v1.0.7). The downloader verifies pinned Git and Git-annex objects. The runner verifies the receipt for every input and calls `python -m lexis_anatomy.native` with `--require-verified`. Expected output is 12 verified files per pipeline and a JSON report per run. Use `python -m lexis_anatomy.native --help` for single-run arguments. `lexis-native-audit` is an alias for the same command. The examples retrieve public files from their custodians and the distribution contains no participant data.
+
+## Bounds on interhemispheric crossings
+
+Install the `laterality` extra to use the optimization command. The ROI table also needs a `hemisphere` field containing `L`, `R`, or `M` for midline. Supply the selected observed positions as a NumPy integer array. Square exports need pairs of zero-based row and column positions. Packed exports take a vector of zero-based feature positions and default to the complete input. The audit always uses the full supplied export to constrain the maps.
+
+    python -m pip install "lexis_anatomy-2.2.0-py3-none-any.whl[laterality]"
+    python examples/make_example.py example-audit
+    python -m lexis_anatomy.laterality packed --values example-audit/crossing-packed.npy --roi-table example-audit/rois.tsv --reference example-audit/crossing-reference.npy --reference-manifest example-audit/crossing-manifest.json --require-reference-proof
+
+The synthetic export contains two tied coefficients. One admissible reference pair crosses the hemispheres. The other stays within a hemisphere. The global assignment therefore gives exactly one crossing in the two positions. Adding `--selected example-audit/crossing-one-position.npy` gives the interval zero to one for the first position, and the majority remains unresolved.
+
+The JSON contains the minimum and maximum crossing counts, the strict majority threshold, and a witness map for each endpoint. Witness maps use zero-based indices into the reference ROI table. A strict majority requires more than half of the selected positions to cross. Midline endpoints contribute zero. Agreement uses the declared decimal tokens or an absolute Pearson tolerance when requested. Bounds are conditional on the reference, the verified manifest in strict mode, and the supplied representation. Packed features use distinct unordered pairs. Square exports enforce shared row and column assignments and check every coefficient. Missing evidence, no feasible map, and uncertified optimization have separate reasons and no reported endpoints.
 
 ## Scope
 

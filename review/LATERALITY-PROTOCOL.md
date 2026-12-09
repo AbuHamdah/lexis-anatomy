@@ -1,0 +1,23 @@
+# Crossing-count benchmark
+
+## Outcomes
+
+The outcome is the number of selected observed feature positions whose inferred endpoints are one left and one right ROI. Midline regions contribute zero. The primary statement is whether at least 58 of 115 selected positions are interhemispheric. The classifier columns are fixed. Scores concern interpretation of existing numerical features.
+
+The bound method reports both sharp endpoints under the declared coefficient and assignment constraints. It issues a majority decision only if every feasible map yields that decision. A degenerate interval identifies the exact count. The current matcher and its forced comparator each issue a point count only upon returning a verified or corrected complete map. The forced comparator uses its existing first-unused-candidate rule. Both legacy comparators check full agreement at the saved precision. The three methods receive the same available coefficient evidence and score the same positions.
+
+## Ghent
+
+Reuse the original Ghent benchmark enrollment, held-out folds, selected columns and opaque cases. Include all 72 exact ambiguities. They comprise 24 intact twin squares, 24 jointly swapped twin squares and 24 full packed exports with two exchanged tied values. For squares, score the fixed 115 lower-triangle positions selected in each participant's original held-out fold. For the full packed twin cases, score the corresponding 115 packed columns while matching every coefficient in the export. The selected positions are fixed even when their anatomical labels change.
+
+Include the original 24 rounded selected-column cases at each of 5, 6 and 7 decimals as precision strata. Use every supplied position for these packed cases. Include 24 intact squares and 24 intact selected-column exports as controls. Coefficient agreement uses the original integer-token rule after rounding at the saved precision. A finer bin can share a boundary with a coarser bin, so the actual results at each precision are scored separately. Score correct and erroneous majority decisions, unresolved decisions and exact counts. For interval results report planted-count coverage and interval widths. Report how often the bound method correctly resolves a case when the current method returns no map. Report the number of planted majority cases to make class imbalance visible. Cases reuse 24 participants. Counts are descriptive.
+
+The method, precision, outcome, inclusion rules and scripts are committed before new predictions are run. The audit reads the original published-case manifest and arrays, training-fold positions and the ROI table. It keeps the private scoring key closed until the new predictions and their digests are written. The benchmark is a retrospective reuse of prior case scenarios by the same operator.
+
+## Transport
+
+Use the same 12 native XCP-D and 12 native Yale resting-state exports, acquisition receipts, reference-generation methods and absolute tolerances as the earlier native verification. Determine each retained ROI's hemisphere from the centroid of its positive voxels in the declared atlas affine. Treat a centroid within 1 mm of the midline as midline. In each native square matrix, choose an ordered set of 115 strict-lower positions with the fixed seed defined in the transport script. Test both the untouched square export in its stored order after the documented Pearson scale conversion and the projection of those 115 entries to a packed vector. The packed projection is a derived representation of that same published file. Use native ordered headers or the published Yale order as the evaluation lookup. Record planted-count coverage, exact counts and majority decisions separately for dataset and form.
+
+## Historical Taran case
+
+Use the 115 published feature positions, the earlier source-only shift supported by the common-cell comparison, and its published-raster candidate targets at profile windows 0.005, 0.010 and 0.020. Hold source positions fixed for each scenario. Use one assignment for every occurrence of the same ambiguous target. Require distinct atlas identities for different target slots and preserve the identities of anchored targets. Optimize the absolute crossing count in the inferred source scenario and, under the same target alternatives, the count with the released source order and the difference between these counts. Score the published fixed order and the historical target-only alternative separately using their declared shifts. The counterfactual layout results describe sensitivity to task assumptions. They do not receive the status of a certified same-source numerical reference. Report the favored and competing layouts with their prior common-cell comparison errors.

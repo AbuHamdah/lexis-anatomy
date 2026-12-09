@@ -1,0 +1,24 @@
+{
+  "code_sha256": {
+    "LATERALITY-PROTOCOL.md": "ad1e4aee6cdac423355c930f315de607a41e8194e76025936864355ea0cff57a",
+    "audit.py": "dd83a572f60397a3b0d328d4d41ac8b745745fd25d1a6990b05fa0b9fa509741",
+    "ghent_laterality.py": "9943be8fdd8523661581c68b060d9a194d9b8270ac6ad4a4f8c071241d684496",
+    "laterality.py": "cc2e9688b5f237b72a716a7b9cd5ae30e92fb25376815d79e92c4479b72e5104",
+    "native.py": "96f46caf0c24f90e77c7261aa743e4942d1055026f6fa3483cfe8aff52eb36f9",
+    "native_laterality.py": "de3e38421080673f44ed6fb3e3ef183b3940557f074e0a058813d201a7722097",
+    "taran_laterality.py": "0005cdc250caa80a1f258b4003cf62d65f0fc784bdd0bd63d81ab011db5fb655"
+  },
+  "committed_utc": "2026-12-09T15:43:23.659642+00:00",
+  "feature_columns_sha256": "1d3f14c68fb1b5d3928661dbb4002e6df8cd7191b4ab7b61820f48d7a91eb565",
+  "folds_sha256": "20fb10565294b8bde9de7a0975757bafdb32b8b1bfff55f85e41704ceffa1010",
+  "jobs_sha256": "96ff853da8716ac4cada1e825a255feef2ea118af726ed6194f9f12eaef93ced",
+  "original_key_sha256": "d76613803c99b3f78dca62b19abbf49a09854a711bb6177128e034202471f742",
+  "original_manifest_sha256": "7bfd9c9bcddd421b3b2884d54f72b9022285c14f46d9348b655d171d4081e6bf",
+  "roi_table_sha256": "edb33658515f744b01b78bb7f5ff50643af9ec932dfdad66f5ecffd52e3b58f1",
+  "software": {
+    "lexis-anatomy": "2.2.0",
+    "numpy": "2.5.1",
+    "scipy": "1.18.0"
+  },
+  "threshold": 58
+}
