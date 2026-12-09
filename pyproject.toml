@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lexis-anatomy"
+version = "2.1.0"
+description = "Audit the anatomical identity of neuroimaging connectivity features"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+
+[project.optional-dependencies]
+native = ["nibabel>=5"]
+
+[project.scripts]
+lexis-audit = "lexis_anatomy.audit:main"
+lexis-native-audit = "lexis_anatomy.native:main"
+
+[project.urls]
+Repository = "https://github.com/AbuHamdah/lexis-anatomy"
+Issues = "https://github.com/AbuHamdah/lexis-anatomy/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]

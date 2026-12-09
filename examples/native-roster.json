@@ -1,0 +1,366 @@
+{
+  "selection_salt": "LEXIS-native-export-v2",
+  "runs_per_source": 12,
+  "exclusions": {
+    "ds006623": [
+      "sub-02",
+      "sub-04",
+      "sub-05",
+      "sub-07",
+      "sub-11",
+      "sub-12",
+      "sub-14",
+      "sub-19",
+      "sub-21",
+      "sub-22",
+      "sub-25",
+      "sub-26",
+      "sub-29"
+    ],
+    "ds007286": [
+      "sub-pa0475",
+      "sub-pa1760",
+      "sub-pa2207",
+      "sub-pa3822",
+      "sub-pa4021",
+      "sub-pa4349",
+      "sub-pa4781",
+      "sub-pa5969",
+      "sub-pa5995",
+      "sub-pa6186",
+      "sub-pb10096",
+      "sub-pb7929",
+      "sub-pb9744"
+    ]
+  },
+  "datasets": [
+    {
+      "dataset": "ds006623",
+      "version": "1.0.0",
+      "commit": "9c36d2c59d58fbbced4af6d0413d22a6ea5c4880",
+      "available_after_prior_run_exclusion": 13,
+      "participants": [
+        {
+          "participant": "sub-27",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-27/func/sub-27_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-mean_timeseries.tsv",
+              "git_blob": "00855483f07e4d7226b5e8af6eaa5e39f1e5c6c5"
+            },
+            "matrix": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-27/func/sub-27_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-pearsoncorrelation_relmat.tsv",
+              "git_blob": "b15194c73a0940a2a525e742f21017c079eae502"
+            }
+          }
+        },
+        {
+          "participant": "sub-24",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-24/func/sub-24_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-mean_timeseries.tsv",
+              "git_blob": "7dda5b7e557f3280b141981589a91be169846a28"
+            },
+            "matrix": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-24/func/sub-24_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-pearsoncorrelation_relmat.tsv",
+              "git_blob": "d451dd5a89210fb375610ae372902f2e94745624"
+            }
+          }
+        },
+        {
+          "participant": "sub-13",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-13/func/sub-13_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-mean_timeseries.tsv",
+              "git_blob": "700caf01826f1b0c5aed4d241276af0ec6d8c778"
+            },
+            "matrix": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-13/func/sub-13_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-pearsoncorrelation_relmat.tsv",
+              "git_blob": "1f3d0d0dbb6417881591b8632c5f8e8d2272329a"
+            }
+          }
+        },
+        {
+          "participant": "sub-17",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-17/func/sub-17_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-mean_timeseries.tsv",
+              "git_blob": "4b3415aba7e267f9c42aeb85fdaf54d6515045a4"
+            },
+            "matrix": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-17/func/sub-17_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-pearsoncorrelation_relmat.tsv",
+              "git_blob": "b02b0a87f6cc7b0b181860760361ea52ffbfc9b9"
+            }
+          }
+        },
+        {
+          "participant": "sub-15",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-15/func/sub-15_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-mean_timeseries.tsv",
+              "git_blob": "d50f988b06907337d33dc1b0e20aad40394c8d13"
+            },
+            "matrix": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-15/func/sub-15_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-pearsoncorrelation_relmat.tsv",
+              "git_blob": "50021b0cd014b79d8f319811459adcc87e815cc7"
+            }
+          }
+        },
+        {
+          "participant": "sub-28",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-28/func/sub-28_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-mean_timeseries.tsv",
+              "git_blob": "c5deed59c33cde7738ae1cc9d26c6e5c7b958b53"
+            },
+            "matrix": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-28/func/sub-28_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-pearsoncorrelation_relmat.tsv",
+              "git_blob": "7f92cfb606ba3077704938cb2b684508b6168556"
+            }
+          }
+        },
+        {
+          "participant": "sub-23",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-23/func/sub-23_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-mean_timeseries.tsv",
+              "git_blob": "36c116cf1cf97ae3384bb0049598f4758e26d278"
+            },
+            "matrix": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-23/func/sub-23_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-pearsoncorrelation_relmat.tsv",
+              "git_blob": "d6ffa329a3f2bcb70b3f21934e5977a4bd278a18"
+            }
+          }
+        },
+        {
+          "participant": "sub-03",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-03/func/sub-03_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-mean_timeseries.tsv",
+              "git_blob": "fa3f64654154b38328e68f6615362641bf49fcce"
+            },
+            "matrix": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-03/func/sub-03_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-pearsoncorrelation_relmat.tsv",
+              "git_blob": "3cb6d436408782145a2c563fe77f20d6eaa152c0"
+            }
+          }
+        },
+        {
+          "participant": "sub-30",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-30/func/sub-30_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-mean_timeseries.tsv",
+              "git_blob": "b0e9571b39fee4773b5690d5d14b64599e7ac020"
+            },
+            "matrix": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-30/func/sub-30_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-pearsoncorrelation_relmat.tsv",
+              "git_blob": "a47972e93c46bff01e67633542ab8be836ed872f"
+            }
+          }
+        },
+        {
+          "participant": "sub-16",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-16/func/sub-16_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-mean_timeseries.tsv",
+              "git_blob": "d2d24aec3571b6c2be8f3e7b7a262b171e051fd1"
+            },
+            "matrix": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-16/func/sub-16_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-pearsoncorrelation_relmat.tsv",
+              "git_blob": "e189087fdf5d9293435ce3167c334e3f305d3ca0"
+            }
+          }
+        },
+        {
+          "participant": "sub-06",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-06/func/sub-06_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-mean_timeseries.tsv",
+              "git_blob": "58d600f56e4446e9a860d2413883582de550bfa5"
+            },
+            "matrix": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-06/func/sub-06_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-pearsoncorrelation_relmat.tsv",
+              "git_blob": "cdcd21cb5f482b2481500f694c5c9e8111e8f75e"
+            }
+          }
+        },
+        {
+          "participant": "sub-18",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-18/func/sub-18_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-mean_timeseries.tsv",
+              "git_blob": "f00c40d5ea699001b5fe84759d58b1da345afee8"
+            },
+            "matrix": {
+              "path": "derivatives/xcp_d_without_GSR_bandpass_output/sub-18/func/sub-18_task-rest_run-1_space-MNI152NLin2009cAsym_seg-4S156Parcels_stat-pearsoncorrelation_relmat.tsv",
+              "git_blob": "5ed46a91beffca7b8dab9db8790875579fd091c0"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "ds007286",
+      "version": "1.0.7",
+      "commit": "651de7eb0c882cfbf548718797769199cf4b0a3f",
+      "available_after_prior_run_exclusion": 396,
+      "participants": [
+        {
+          "participant": "sub-pa2888",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/roimean_Shen268/sub-pa2888/ses-01/func/sub-pa2888_ses-01_task-rest_run-01_atlas-shen268_desc-bis_timeseries.tsv",
+              "git_blob": "e673d105c17e678995e6f0eab98bc5f01c014ee8"
+            },
+            "matrix": {
+              "path": "derivatives/MC_Shen268/sub-pa2888/ses-01/func/sub-pa2888_ses-01_task-rest_run-01_atlas-shen268_desc-bis_matrix.tsv",
+              "git_blob": "1380b3b316db52e992e0231bf34896cea8d83ee1"
+            }
+          }
+        },
+        {
+          "participant": "sub-pa1886",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/roimean_Shen268/sub-pa1886/ses-01/func/sub-pa1886_ses-01_task-rest_run-01_atlas-shen268_desc-bis_timeseries.tsv",
+              "git_blob": "8ec8bba1e9e8d316766ffc6e2a999c5ebe22eb71"
+            },
+            "matrix": {
+              "path": "derivatives/MC_Shen268/sub-pa1886/ses-01/func/sub-pa1886_ses-01_task-rest_run-01_atlas-shen268_desc-bis_matrix.tsv",
+              "git_blob": "d8f01fbeac3b60d93d607a0f7621b45585179e97"
+            }
+          }
+        },
+        {
+          "participant": "sub-pa2586",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/roimean_Shen268/sub-pa2586/ses-01/func/sub-pa2586_ses-01_task-rest_run-01_atlas-shen268_desc-bis_timeseries.tsv",
+              "git_blob": "e9c89fb060dc725a176ece9180aaa832708c16a7"
+            },
+            "matrix": {
+              "path": "derivatives/MC_Shen268/sub-pa2586/ses-01/func/sub-pa2586_ses-01_task-rest_run-01_atlas-shen268_desc-bis_matrix.tsv",
+              "git_blob": "e31b3411ffb64f344b2aae6a85ca501ae03720a0"
+            }
+          }
+        },
+        {
+          "participant": "sub-pb10024",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/roimean_Shen268/sub-pb10024/ses-01/func/sub-pb10024_ses-01_task-rest_run-01_atlas-shen268_desc-bis_timeseries.tsv",
+              "git_blob": "d021b5d17d0dd02a8cfdcdf3afee14de784ac7af"
+            },
+            "matrix": {
+              "path": "derivatives/MC_Shen268/sub-pb10024/ses-01/func/sub-pb10024_ses-01_task-rest_run-01_atlas-shen268_desc-bis_matrix.tsv",
+              "git_blob": "570bf14a3342c956de0f07935a6c28c0cba8e69c"
+            }
+          }
+        },
+        {
+          "participant": "sub-pa2061",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/roimean_Shen268/sub-pa2061/ses-01/func/sub-pa2061_ses-01_task-rest_run-01_atlas-shen268_desc-bis_timeseries.tsv",
+              "git_blob": "69a73e173b4842b10c45621c1b15fe6b45308930"
+            },
+            "matrix": {
+              "path": "derivatives/MC_Shen268/sub-pa2061/ses-01/func/sub-pa2061_ses-01_task-rest_run-01_atlas-shen268_desc-bis_matrix.tsv",
+              "git_blob": "f59abf59b6b7f41c98b7a3da22a89150fe17f770"
+            }
+          }
+        },
+        {
+          "participant": "sub-pb10286",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/roimean_Shen268/sub-pb10286/ses-01/func/sub-pb10286_ses-01_task-rest_run-01_atlas-shen268_desc-bis_timeseries.tsv",
+              "git_blob": "4bda13b371d9c52d26caa729ec4a941f6d5b36be"
+            },
+            "matrix": {
+              "path": "derivatives/MC_Shen268/sub-pb10286/ses-01/func/sub-pb10286_ses-01_task-rest_run-01_atlas-shen268_desc-bis_matrix.tsv",
+              "git_blob": "4b9eff50cf53cfb2d73ef390309e9ed7bcec5712"
+            }
+          }
+        },
+        {
+          "participant": "sub-pa5460",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/roimean_Shen268/sub-pa5460/ses-01/func/sub-pa5460_ses-01_task-rest_run-01_atlas-shen268_desc-bis_timeseries.tsv",
+              "git_blob": "9b60c1d6bf4066432cd5277f6030b8d12acf6010"
+            },
+            "matrix": {
+              "path": "derivatives/MC_Shen268/sub-pa5460/ses-01/func/sub-pa5460_ses-01_task-rest_run-01_atlas-shen268_desc-bis_matrix.tsv",
+              "git_blob": "e3f13da4a529c334ec4fa0f25b6a7caa65fe6cd7"
+            }
+          }
+        },
+        {
+          "participant": "sub-pa1327",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/roimean_Shen268/sub-pa1327/ses-01/func/sub-pa1327_ses-01_task-rest_run-01_atlas-shen268_desc-bis_timeseries.tsv",
+              "git_blob": "1a305d5a3102f5df407b6d4c64086cb1c99c71de"
+            },
+            "matrix": {
+              "path": "derivatives/MC_Shen268/sub-pa1327/ses-01/func/sub-pa1327_ses-01_task-rest_run-01_atlas-shen268_desc-bis_matrix.tsv",
+              "git_blob": "ff4533e5709da7ef86dbb2c7a8ed7c0c12a59063"
+            }
+          }
+        },
+        {
+          "participant": "sub-pa6121",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/roimean_Shen268/sub-pa6121/ses-01/func/sub-pa6121_ses-01_task-rest_run-01_atlas-shen268_desc-bis_timeseries.tsv",
+              "git_blob": "ba814c034e7ac29a7248292911252617f53b14f8"
+            },
+            "matrix": {
+              "path": "derivatives/MC_Shen268/sub-pa6121/ses-01/func/sub-pa6121_ses-01_task-rest_run-01_atlas-shen268_desc-bis_matrix.tsv",
+              "git_blob": "276a9aafb4653e34a3a50fc273db723050512ef2"
+            }
+          }
+        },
+        {
+          "participant": "sub-pa6001",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/roimean_Shen268/sub-pa6001/ses-01/func/sub-pa6001_ses-01_task-rest_run-01_atlas-shen268_desc-bis_timeseries.tsv",
+              "git_blob": "f1e34ecda000f4b5c3d40876b7ce407149d13ad8"
+            },
+            "matrix": {
+              "path": "derivatives/MC_Shen268/sub-pa6001/ses-01/func/sub-pa6001_ses-01_task-rest_run-01_atlas-shen268_desc-bis_matrix.tsv",
+              "git_blob": "df1b68baaf1870bedba042286d57540b4ca5b048"
+            }
+          }
+        },
+        {
+          "participant": "sub-pa2214",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/roimean_Shen268/sub-pa2214/ses-01/func/sub-pa2214_ses-01_task-rest_run-01_atlas-shen268_desc-bis_timeseries.tsv",
+              "git_blob": "15e726b54db6a865c3a77625e5f4d2543895a993"
+            },
+            "matrix": {
+              "path": "derivatives/MC_Shen268/sub-pa2214/ses-01/func/sub-pa2214_ses-01_task-rest_run-01_atlas-shen268_desc-bis_matrix.tsv",
+              "git_blob": "767e7a282eb5f28d9149e5e6f0f27c1ca69e7fc3"
+            }
+          }
+        },
+        {
+          "participant": "sub-pa4230",
+          "assets": {
+            "timeseries": {
+              "path": "derivatives/roimean_Shen268/sub-pa4230/ses-01/func/sub-pa4230_ses-01_task-rest_run-01_atlas-shen268_desc-bis_timeseries.tsv",
+              "git_blob": "e5d0d77fdf66d7c780eca8c8220b1c5c499c0e81"
+            },
+            "matrix": {
+              "path": "derivatives/MC_Shen268/sub-pa4230/ses-01/func/sub-pa4230_ses-01_task-rest_run-01_atlas-shen268_desc-bis_matrix.tsv",
+              "git_blob": "8a3a91e6543e5849a9063c91093e483534ea9b7a"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
